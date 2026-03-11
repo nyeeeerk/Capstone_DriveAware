@@ -1,6 +1,6 @@
 ﻿# drive_aware
 
-A new Flutter project.
+A Capstone Drive Drowsiness Project.
 
 ## Getting Started
 
